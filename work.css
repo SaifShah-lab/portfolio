@@ -24,3 +24,4 @@ input[type=file]{width:100%;max-width:340px;font-size:16px;padding:8px}
 #sw button{writing-mode:vertical-rl;align-items:center;justify-content:flex-end;padding:10px 4px;font-size:16px}
 .stub svg{width:64px;flex:none}.trip svg{width:34px}.stub span{white-space:nowrap}
 .mine{display:block;width:100%;height:auto}.cover{display:block;width:100%;aspect-ratio:10/7;object-fit:cover;margin-bottom:6px}
+h1 img{box-shadow:0 0 0 clamp(3px,.5vw,7px) var(--name)}
