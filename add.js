@@ -9,7 +9,11 @@ const make=(tag,props={},...kids)=>{const e=Object.assign(document.createElement
   if(/^https?:\/\//.test(p.link||''))text.append(make('p',{},make('a',{href:p.link,textContent:'View project'})));
   const box=make('div',{className:p.image?'fit':''},text);
   if(p.image)box.append(make('img',{src:p.image,alt:p.title,className:'mine',loading:'lazy'}));
-  document.getElementById(next[key]).before(make('section',{id,className:i%2?'':'alt'},box));
+  const section=make('section',{id,className:i%2?'':'alt'},box),more=make('div',{className:'more'});
+  if(p.video){const v=make('video',{src:p.video,controls:true,muted:true,loop:true,playsInline:true,preload:'metadata'});v.setAttribute('aria-label',p.title+' demo video');more.append(make('figure',{},v,make('figcaption',{textContent:'The site running'})))}
+  if(p.brand)more.append(make('figure',{},make('img',{src:p.brand,alt:p.title+' logo, font and colours',loading:'lazy'}),make('figcaption',{textContent:'Logo, font and colours'})));
+  if(more.childElementCount)section.append(more);
+  document.getElementById(next[key]).before(section);
   const a=make('a',{href:'#'+id});if(p.image)a.append(make('img',{src:p.image,alt:'',className:'cover'}));a.append(p.title);
   document.querySelectorAll('#index > div > div')[order.indexOf(key)].append(a);
 });
