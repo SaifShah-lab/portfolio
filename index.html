@@ -1,203 +1,61 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- The files of this page are in the portfolio-3d folder. -->
+<base href="/portfolio/portfolio-3d/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Saif Shah portfolio</title>
-<meta name="description" content="Portfolio of Saif Shah, a software engineering student who designs: graphic design, AI, development and UX.">
+<meta name="description" content="Portfolio of Saif Shah, a software engineering student in Lahore who works where graphic design, AI and code meet.">
+<meta property="og:title" content="Saif Shah portfolio">
+<meta property="og:image" content="https://saifshah-lab.github.io/portfolio/portfolio-3d/images/share.jpg">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Familjen+Grotesk:wght@400;500;700&family=Gulzar&display=swap">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#f0f0f0,#0e1118);--ink:light-dark(#10131c,#f0f2f7);--name:light-dark(#1f62f0,#5d90ff);--blue:#1b57dc;--card:light-dark(#ffffff,#191e2a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Familjen Grotesk",Arial,sans-serif;overflow-x:clip}
-header,section,footer{padding:clamp(20px,4vw,64px) max(5vw,16px,calc(50vw - 620px))}
-header{padding-block:14px;display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center}
-header b{margin-right:auto}a{color:inherit;text-underline-offset:4px}nav a{display:inline-block;padding:10px 0;margin-right:18px}
-h1,h2{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.025em;margin:0 0 18px;text-wrap:balance}
-h3{font-size:26px;line-height:1.15;margin:18px 0 8px}p{margin:0 0 14px;max-width:62ch}small{font-size:14px}
-.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(20px,4vw,64px);align-items:end;padding-top:12px}
-h1{font:800 clamp(120px,23vw,300px)/.82 "Big Shoulders Display",Impact,sans-serif;letter-spacing:-.01em;color:var(--name);margin:0;position:relative;text-transform:uppercase}h1 span{display:block}
-h1 img{position:absolute;left:1.64em;bottom:0;height:100%;width:auto;aspect-ratio:.68;object-fit:cover;border-radius:999px}
-.tailor{background:#ff5a3c;color:#10131c}.tailor button{border-color:#10131c}.tailor button[aria-pressed=true]{background:#10131c;color:#fff}.tailor :focus-visible{outline-color:#10131c}
-.fit{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:center}.fit svg{width:100%;display:block}
-#sizes label{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:0 12px;border-top:2px solid #10131c;padding:8px 0 0}#sizes output{font-weight:700;font-size:20px}#sizes [lang]{font:19px/1.9 Gulzar,serif;text-align:right;padding-right:6px}
-#sizes input{grid-column:1/-1;width:100%;min-height:36px;padding:0;border:0;accent-color:#10131c}
-figure{margin:0}figcaption{padding-top:8px;font-weight:500}.apps{margin-top:clamp(24px,4vw,56px)}.brand .logo{max-width:480px;margin:auto}
-.read{background:var(--card)}#page p{margin:0;padding:12px 16px;max-width:none;line-height:1.45;cursor:pointer}#page [dir=rtl]{font-family:Gulzar,serif;line-height:2}#page.f p{opacity:.38}#page.f .on{opacity:1;background:#ffd3c9;color:#10131c}
-.slide{display:grid;gap:4px}.slide input,.queue input{width:100%;min-height:36px;border:0;padding:0;accent-color:var(--name)}
-.queue input{accent-color:#fff}.queue label{display:grid;grid-template-columns:1fr auto;gap:0 12px;border-top:2px solid #fff;padding-top:8px}.queue input{grid-column:1/-1}.queue output{font-weight:700}
-#wait{font:800 clamp(72px,11vw,130px)/.9 "Big Shoulders Display",Impact,sans-serif;margin-bottom:10px}#line{width:100%;display:block}
-.top p{font-size:21px;line-height:1.4}.blue :focus-visible{outline-color:#fff}
-.blue button,.blue input{border-color:#fff}.blue button[aria-pressed=true]{background:#fff;color:#1b57dc}.blue input::placeholder{color:#cfe0ff}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,64px);align-items:center;padding-block:clamp(32px,4vw,64px)}
-canvas{color:#fff;display:block;width:100%;aspect-ratio:1}
-.row{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0;align-items:center}
-button,input{font:500 17px "Familjen Grotesk","Gulzar",sans-serif;min-height:46px;min-width:46px;padding:4px 14px;border:2px solid var(--ink);background:none;color:inherit;border-radius:0}
-button{cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:var(--bg)}#letters button{font-size:22px;line-height:1.2}
-input{width:84px;text-align:center;font-size:20px}:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-label{display:flex;gap:10px;align-items:center}
-.blue{background:var(--blue);color:#fff}:is(.how,.tailor) ol{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}:is(.how,.tailor) strong{display:block;font-size:24px;line-height:1.2;margin-bottom:8px}
-.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 24px}article svg{width:100%;display:block}
-dl{margin:0;display:grid;grid-template-columns:78px minmax(0,1fr);gap:6px 10px;font-size:16px}dt{font-weight:700}dd{margin:0}
-.about{background:var(--card)}.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,64px)}
-footer{padding-block:24px}
-@media(max-width:1000px){.top{grid-template-columns:1fr}}
-@media(max-width:820px){.work,.two{grid-template-columns:1fr}:is(.how,.tailor) ol{grid-template-columns:1fr;gap:18px}article{max-width:520px}}
-@media(max-width:640px){.fit{grid-template-columns:1fr}.fit svg{max-width:300px;margin:auto}.hero{grid-template-columns:1fr}.hero canvas{max-width:78vw;margin:auto}h1{font-size:38vw}h1 img{left:auto;right:0;width:29vw;height:80%}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style><link rel="stylesheet" href="work.css"></head><body>
-<header class="bar"><b>Saif Shah</b><nav><a href="#graphic">Graphic design</a><a href="#ai">AI</a><a href="#development">Development</a><a href="#ux">UX design</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
-<main>
-<section class="top"><h1 aria-label="Saif Shah"><span>Saif</span><span>Shah</span><img src="saif.jpg" alt="Portrait of Saif Shah"></h1>
-<div><p>I am a software engineering student in Lahore who designs. I work where graphic design, AI and code meet.</p><p><a href="#work">See 14 projects in four fields</a></p></div></section>
-<section class="alt" id="work"><h2>Work</h2><div class="cols" id="index"></div></section>
-<section class="cat c1" id="graphic"><h2>Graphic design</h2><p>Identity, posters and packaging in which Urdu and English share the page.</p></section>
-<section class="brand" id="naap-project"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="naap" viewBox="0 0 260 180"><path fill="none" stroke="currentColor" stroke-width="20" stroke-linejoin="round" d="M238 62V108H186V8"/><path fill="none" stroke="currentColor" stroke-width="20" d="M150 66V84Q150 108 126 108H42Q18 108 18 84V66"/><path stroke="var(--tick)" stroke-width="3" d="M186 20h10M186 34h6M186 48h10M186 62h6M186 76h10M186 90h6"/><path fill="var(--dot,currentColor)" fill-rule="evenodd" d="M226 36a12 12 0 1 0 24 0a12 12 0 1 0 -24 0ZM232 36a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0ZM239.4 36a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0ZM56 138a12 12 0 1 0 24 0a12 12 0 1 0 -24 0ZM62 138a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0ZM69.4 138a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0ZM88 138a12 12 0 1 0 24 0a12 12 0 1 0 -24 0ZM94 138a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0ZM101.4 138a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0ZM72 164a12 12 0 1 0 24 0a12 12 0 1 0 -24 0ZM78 164a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0ZM85.4 164a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0Z"/></symbol></svg>
-<div class="fit"><svg viewBox="0 0 400 300" role="img" aria-label="Naap logo in Urdu and English" class="logo"><use href="#naap" x="60" y="14" width="280" height="194" style="color:var(--ink);--tick:var(--bg);--dot:#ff5a3c"/><text x="200" y="284" text-anchor="middle" font-family="Familjen Grotesk,sans-serif" font-weight="700" font-size="84" letter-spacing="-3" fill="var(--ink)">naap</text></svg>
-<div><h3 class="t">Naap, where dots become buttons</h3><p>Naap (<span lang="ur" dir="rtl">ناپ</span>) means measure. In Urdu the word already carries four dots, so they became shirt buttons. The upright letter alif became a measuring tape.</p><p>Both scripts use the same heavy, even stroke, so they look like one name and not a logo with a translation added.</p><p><small>Naap is an invented shop, so there was no client and no interview. A real tailor's story should replace it.</small></p></div></div>
-<div class="work apps"><figure><svg viewBox="0 0 400 300" role="img" aria-label="Shop front with the Naap sign"><path fill="#cfe0ff" d="M0 0h400v300H0z"/><path fill="#f7f4ef" d="M30 40h340v260H30z"/><path fill="#c9ccd6" d="M42 142h316v12H42z"/><path fill="#10131c" d="M42 56h316v88H42z"/><use href="#naap" x="236" y="64" width="104" height="72" style="color:#ffffff;--tick:#10131c;--dot:#ff5a3c"/><text x="66" y="118" text-anchor="start" font-family="Familjen Grotesk,sans-serif" font-weight="700" font-size="54" letter-spacing="-1" fill="#ffffff">naap</text><path fill="#26407f" d="M56 166h170v134H56zM244 166h100v134H244z"/><path fill="#3a5bb0" d="M56 166h70l-50 134H56zM244 166h40l-36 134h-4z"/><path fill="#ff5a3c" d="M104 206l22-10q14 12 28 0l22 10 10 34-14 4-6-18v74h-52v-74l-6 18-14-4z"/><path fill="#ffffff" d="M328 230h6v28h-6z"/></svg><figcaption>Shop sign</figcaption></figure><figure><svg viewBox="0 0 400 300" role="img" aria-label="Woven garment label"><path fill="#1b57dc" d="M0 0h400v300H0z"/><path fill="none" stroke="#3f74ea" stroke-width="2" d="M8 0V300M22 0V300M36 0V300M50 0V300M64 0V300M78 0V300M92 0V300M106 0V300M120 0V300M134 0V300M148 0V300M162 0V300M176 0V300M190 0V300M204 0V300M218 0V300M232 0V300M246 0V300M260 0V300M274 0V300M288 0V300M302 0V300M316 0V300M330 0V300M344 0V300M358 0V300M372 0V300M386 0V300"/><path fill="#123c9c" d="M88 78h240v160H88z"/><path fill="#ffffff" d="M78 66h240v160H78z"/><use href="#naap" x="132" y="80" width="132" height="91" style="color:#10131c;--tick:#ffffff;--dot:#ff5a3c"/><text x="198" y="210" text-anchor="middle" font-family="Familjen Grotesk,sans-serif" font-weight="700" font-size="30" letter-spacing="-1" fill="#10131c">naap</text><path stroke="#ff5a3c" stroke-width="3" stroke-dasharray="9 6" d="M86 76v140M310 76v140"/></svg><figcaption>Garment label</figcaption></figure><figure><svg viewBox="0 0 400 300" role="img" aria-label="Paper carrier bag"><path fill="#ffd3c9" d="M0 0h400v300H0z"/><path fill="#e9a898" d="M130 270h190l50 30H130z"/><path fill="none" stroke="#10131c" stroke-width="5" d="M160 74q0-52 34-52t34 52"/><path fill="#ff5a3c" d="M110 70h170v204H110z"/><path fill="#d0401f" d="M280 70l34 16v176l-34 12z"/><path fill="#ff7a60" d="M110 70h170v12H110z"/><use href="#naap" x="128" y="108" width="134" height="93" style="color:#ffffff;--tick:#ff5a3c;--dot:#10131c"/><text x="195" y="246" text-anchor="middle" font-family="Familjen Grotesk,sans-serif" font-weight="700" font-size="36" letter-spacing="-1" fill="#ffffff">naap</text></svg><figcaption>Carrier bag</figcaption></figure><figure><svg viewBox="0 0 400 300" role="img" aria-label="Printed measurement card"><path fill="#10131c" d="M0 0h400v300H0z"/><g transform="rotate(-5 200 150)"><path fill="#2f3648" d="M102 32h216v252H102z"/><path fill="#ffffff" d="M92 22h216v252H92z"/><path fill="#1b57dc" d="M92 22h216v66H92z"/><use href="#naap" x="222" y="28" width="74" height="51" style="color:#ffffff;--tick:#1b57dc;--dot:#ffffff"/><text x="108" y="66" text-anchor="start" font-family="Familjen Grotesk,sans-serif" font-weight="700" font-size="34" letter-spacing="-1" fill="#ffffff">naap</text><g font-family="Familjen Grotesk,sans-serif" font-size="15" fill="#10131c"><text x="108" y="116">Length</text><text x="200" y="116" text-anchor="middle" font-weight="700">40</text><text x="292" y="114" text-anchor="end" font-family="Gulzar,serif">لمبائی</text><path stroke="#c5cbd9" stroke-width="1.5" d="M108 126h184"/><text x="108" y="151">Chest</text><text x="200" y="151" text-anchor="middle" font-weight="700">42</text><text x="292" y="149" text-anchor="end" font-family="Gulzar,serif">چھاتی</text><path stroke="#c5cbd9" stroke-width="1.5" d="M108 161h184"/><text x="108" y="186">Shoulder</text><text x="200" y="186" text-anchor="middle" font-weight="700">18</text><text x="292" y="184" text-anchor="end" font-family="Gulzar,serif">کندھا</text><path stroke="#c5cbd9" stroke-width="1.5" d="M108 196h184"/><text x="108" y="221">Sleeve</text><text x="200" y="221" text-anchor="middle" font-weight="700">24</text><text x="292" y="219" text-anchor="end" font-family="Gulzar,serif">بازو</text><path stroke="#c5cbd9" stroke-width="1.5" d="M108 231h184"/><text x="108" y="256">Collar</text><text x="200" y="256" text-anchor="middle" font-weight="700">16</text><text x="292" y="254" text-anchor="end" font-family="Gulzar,serif">کالر</text><path stroke="#c5cbd9" stroke-width="1.5" d="M108 266h184"/></g></g></svg><figcaption>Measurement card</figcaption></figure></div></section>
-<section class="alt" id="lahore"><h3 class="t">Lahore in four posters</h3><p>A mosque at sunset, kites, a rickshaw and a cup of tea. Each poster uses a small set of flat colours, one large object, and its name in both scripts.</p><div class="posters" id="posters"></div></section>
-<section class="packs" id="rung"><h3 class="t">Rung, spices sorted by colour</h3><p>Rung (<span lang="ur" dir="rtl">رنگ</span>) means colour. Each packet takes the colour of the spice inside, so it can be found on a shelf before its name is read.</p><svg id="packs" viewBox="0 20 672 346" role="img" aria-label="Turmeric, chilli and cumin packets"></svg><p><small>Rung is an invented brand.</small></p></section>
-<section class="cat c2" id="ai"><h2>AI</h2><p>Small models that train and run inside this page, with nothing sent to a server.</p></section>
-<section class="blue hero" id="letter"><div>
-<h3 class="t">A neural network learns to write</h3>
-<p>This letter is being learned live in your browser. Each dot is the network's guess at where ink belongs.</p>
-<div class="row" id="letters" role="group" aria-label="Choose a letter"></div>
-<div class="row"><label for="own">Try your own <input id="own" maxlength="2" autocomplete="off" placeholder="ش"></label></div>
-<div class="row"><button id="play">Pause</button><button id="again">Start again</button></div>
-<p id="stat"></p></div>
-<canvas id="c" role="img" aria-label="Halftone letter drawn by a neural network"></canvas></section>
-<section class="how"><h3 class="t">How it learns a letter</h3><p>No pretrained model or image generator is involved. It is a 2,657-number network written in plain JavaScript.</p>
-<ol><li><strong>Design sets the target</strong>A letter, Latin or Urdu, is drawn once and sampled on a grid of 56 by 56 points.</li><li><strong>AI makes a guess</strong>The network sees only a position and predicts whether ink belongs there. Its error adjusts every weight.</li><li><strong>Code makes it visible</strong>Each guess sets the size of one dot, so learning looks like a halftone print coming into focus.</li></ol></section>
-<section class="alt" id="doodle"><div class="fit"><canvas id="pad" role="img" aria-label="Drawing area"></canvas><div><h3 class="t">A network that reads doodles</h3><p>It invents thousands of wobbly shapes, trains on them in a few seconds, then reads yours. Draw a circle, square, triangle or star.</p><p><strong id="guess" aria-live="polite" style="font-size:24px"></strong></p><div id="odds"></div><div class="row"><button id="wipe">Clear</button></div><p><small id="acc"></small></p></div></div></section>
-<section id="palette"><div class="fit"><div><h3 class="t">Find the palette in a picture</h3><p>K-means clustering groups thousands of pixels by how similar they look to the eye, then returns the main colours.</p><div class="row" id="src" role="group" aria-label="Sample pictures"></div><label class="slide" for="photo">Or use your own picture<input type="file" id="photo" accept="image/jpeg,image/png,image/webp"></label><label class="slide" for="kn" style="margin-top:16px"><span>Colours: <output id="kv">5</output></span><input type="range" id="kn" min="3" max="8" value="5"></label><div id="sw"></div><p id="pmsg" aria-live="polite"></p><p><small>Your picture stays in your browser.</small></p></div><img id="shot" alt="Picture being analysed"></div></section>
-<section class="cat c3" id="development"><h2>Development</h2><p>Small tools in plain JavaScript, and full 3D websites with a server and a database.</p></section>
-<section class="tailor" id="tailor"><div class="fit"><div><h3 class="t">One tailor, two scripts</h3>
-<p>A self-initiated concept for a neighbourhood tailor, giving Urdu and English equal weight. It assumes handwritten measurements get lost or misread, which still has to be tested with real tailors.</p>
-<p>This working prototype is a measurement card both languages share. Move a value and the kameez changes with it.</p>
-<div id="sizes"></div><div class="row" role="group" aria-label="Units"><button id="inch" aria-pressed="true">Inches</button><button id="cm" aria-pressed="false">Centimetres</button><button id="reset">Reset</button></div>
-<small>Sample measurements.</small></div>
-<svg id="kameez" viewBox="28 8 364 382" role="img" aria-label="Kameez drawn from the measurements"></svg></div>
-<ol><li><strong>Design</strong>Sign, garment label, bag, receipt and printed card</li><li><strong>AI</strong>Reading an old handwritten card, with the tailor checking every number</li><li><strong>Computer science</strong>Saving, finding and reprinting a customer's sizes</li></ol></section>
-<section id="tiles"><div class="fit"><div id="tile" role="img" aria-label="Geometric star pattern"></div><div><h3 class="t">Star pattern maker</h3><p>Islamic star patterns can be built from a simple grid: lines leave the middle of every edge at one shared angle and stop where they meet. Change that angle and the whole pattern opens or closes.</p><div class="row" id="grid" role="group" aria-label="Grid"></div><div class="row" id="col" role="group" aria-label="Colours"></div><label class="slide" for="ang"><span>Angle: <output id="angv"></output></span><input type="range" id="ang" min="25" max="80"></label><div class="row"><button id="svgcopy">Copy as SVG</button></div></div></div></section>
-<section class="dev" id="route"><div class="fit"><div><h3 class="t">Two ways to find a route</h3><p>Draw walls and compare two classic algorithms. Both find a shortest route, but A* uses the direction of the goal to search less.</p><div class="row" role="group" aria-label="Algorithm shown"><button id="astar">A*</button><button id="dijk">Dijkstra</button></div><div class="row"><button id="rooms">Rooms</button><button id="rand">Random</button><button id="open">Clear walls</button></div><p id="msg" aria-live="polite"></p><p><small>Blue squares were checked. Drag to add or remove walls.</small></p></div><canvas id="maze" role="img" aria-label="Grid with walls and the shortest route"></canvas></div></section>
-<section class="cat c4" id="ux"><h2>UX design</h2><p>Interfaces that reduce confusion, waiting and effort.</p></section>
-<section class="read" id="reader"><div class="fit"><div><h3 class="t">A calmer way to read</h3><p>Official English can shut people out. This reader shows one sentence at a time in focus, and lets you switch the same sentence to plain English or Urdu.</p>
-<div class="row" id="ver" role="group" aria-label="Version"><button data-v="0">Original</button><button data-v="1">Plain English</button><button data-v="2" lang="ur">آسان اردو</button></div>
-<div class="row"><button id="prev">Previous</button><button id="next">Next</button><button id="focus" aria-pressed="true">Focus</button></div>
-<label class="slide" for="size">Text size<input type="range" id="size" min="18" max="34" value="24"></label>
-<p><small>Sample text. These versions were written in advance. A full version would use a language model, with readers checking its accuracy.</small></p></div><div id="page" aria-live="polite"></div></div></section>
-<section class="blue queue" id="queue"><div class="fit"><div><h3 class="t">The end of the queue</h3><p>Waiting feels longer when nobody can say how long. This estimator runs 2,000 simulated queues and gives an honest range, not one false exact number.</p><div id="qs"></div></div>
-<div><p id="wait" aria-live="polite"></p><p id="range"></p><svg id="line" viewBox="0 0 480 250" role="img" aria-label="People waiting ahead of you"></svg></div></div>
-<p><small>People already at a counter count as ahead of you, and service times are assumed to vary widely. It has not been tested against a real office.</small></p></section>
-<section id="ticket"><div class="fit"><div><h3 class="t">One ticket, both directions</h3><p>Urdu reads from right to left, so translating the words is not enough. The journey, the arrow and the order of details all have to turn around, while the time keeps its usual direction.</p><div class="row" role="group" aria-label="Ticket language"><button id="ten">English</button><button id="tur" lang="ur">اردو</button></div><p><small>Concept screen with a sample journey.</small></p></div><div class="ph" id="phone"></div></div></section>
-<section class="about" id="about"><div class="two"><div><h2>About</h2><p>My interest lies where art meets technology. I study how software is built, and I use that knowledge as a design tool.</p><h3>Experience</h3><p><strong>Design contributor, occasional projects</strong><br>Kizuna, software house</p><h3>Education</h3><p><strong>BS Software Engineering</strong><br>COMSATS University, 2023 to 2027</p><p><strong>Pre-Med</strong><br>Punjab College, 2021 to 2023</p></div>
-<div id="contact"><h2>Contact</h2><p>Lahore, Punjab, Pakistan</p><p><a href="mailto:Saifshahss007@gmail.com">Saifshahss007@gmail.com</a></p><p><a href="https://github.com/SaifShah-lab">GitHub</a></p><p><a href="https://www.linkedin.com/in/saif-shah-a36650374">LinkedIn</a></p><p><a href="https://www.instagram.com/saifshah.ss">Instagram</a></p></div></div></section>
-</main><footer><small>The site, the prototypes and the concept designs were made with AI assistance. Naap and Rung are invented brands.</small></footer>
-<script src="work.js"></script>
+<link rel="preload" href="fonts/display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header><a class="me" href="/portfolio/#top"><img src="icon.svg" alt="" width="36" height="36">Saif Shah</a><nav aria-label="Main"><a href="/portfolio/#work">Work</a><a href="/portfolio/#about">About</a><a href="/portfolio/#contact">Contact</a></nav></header>
+<main id="top">
+<section class="hero">
+  <div id="name"><h1>Saif Shah</h1></div>
+  <div class="intro"><p>I am a software engineering student in Lahore. I work where graphic design, AI and code meet.</p><p><a href="/portfolio/#work">See the work</a></p></div>
+</section>
+<div id="work"></div>
+<div id="projects"></div>
+<section class="piece dark" style="background:#10131c">
+  <div class="scene" id="pins"></div>
+  <div class="words"><h2>A network that learns to write</h2><p>A small neural network, written without any AI library, learns the shape of an Urdu or English letter from scratch. This is its letter ain, built from 3,136 pins.</p><p><a href="all-projects.html#letter">Watch it learn live</a></p></div>
+</section>
+<section class="piece flip" style="background:#dedad1">
+  <div class="scene" id="stars"></div>
+  <div class="words"><h2>Star patterns from one angle</h2><p>Islamic star patterns can be built from a simple grid and a single angle. Move across this one and the whole pattern opens and closes.</p><p><a href="all-projects.html#tiles">Make your own pattern</a></p></div>
+</section>
+<section class="piece" style="background:#c9cdd3">
+  <div class="scene" id="naap"></div>
+  <div class="words"><h2>Naap, a tailor’s identity</h2><p>Naap (ناپ) means measure. The dots of the Urdu word became shirt buttons, and its tall letter became a measuring tape. It is a concept for an invented shop.</p><p><a href="all-projects.html#naap-project">See the full identity</a></p></div>
+</section>
+<section class="more"><h2>More projects</h2><ul>
+  <li><a href="all-projects.html#route">Route finder</a><span>Compares two search algorithms</span></li>
+  <li><a href="all-projects.html#doodle">Doodle reader</a><span>Recognises the shape you draw</span></li>
+  <li><a href="all-projects.html#palette">Palette finder</a><span>Finds the main colours in a photo</span></li>
+  <li><a href="all-projects.html#reader">Calmer reader</a><span>Official English in plain words and Urdu</span></li>
+  <li><a href="all-projects.html#queue">End of the queue</a><span>Estimates how long you will wait</span></li>
+  <li><a href="all-projects.html#ticket">Two-way ticket</a><span>One screen for Urdu and English</span></li>
+  <li><a href="all-projects.html#tailor">Measurement card</a><span>A tailor’s card in two languages</span></li>
+  <li><a href="all-projects.html#lahore">Lahore posters</a><span>Four illustrated posters</span></li>
+  <li><a href="all-projects.html#rung">Rung spices</a><span>Packaging for an invented brand</span></li>
+</ul></section>
+<section class="about" id="about">
+  <div><h2>About</h2><p>My interest lies where art meets technology. I study how software is built, and I use that knowledge as a design tool.</p></div>
+  <dl><dt>BS Software Engineering</dt><dd>COMSATS University, 2023 to 2027</dd><dt>Pre-Med</dt><dd>Punjab College, 2021 to 2023</dd><dt>Design contributor, occasional projects</dt><dd>Kizuna, software house</dd></dl>
+</section>
+<section class="contact" id="contact"><h2>Contact</h2>
+  <p><a class="mail" href="mailto:Saifshahss007@gmail.com">Saifshahss007@gmail.com</a></p>
+  <p class="links"><a href="https://github.com/SaifShah-lab">GitHub</a><a href="https://www.linkedin.com/in/saif-shah-a36650374">LinkedIn</a><a href="https://www.instagram.com/saifshah.ss">Instagram</a></p>
+  <small>Lahore, Pakistan. This site and its projects were made with AI assistance. Naap and Rung are invented brands.</small>
+</section>
+</main>
 <script src="projects.js"></script>
-<script src="add.js"></script>
-<script>{
-const $=i=>document.getElementById(i),N=56,F=24,D=48,H=32,P=N*N,still=matchMedia('(prefers-reduced-motion:reduce)').matches,MAX=1600;
-const G=['ع','g','ک','R','&'],cv=$('c'),cx=cv.getContext('2d');
-let glyph='ع',X,T,W,M,V,step,on=true,seen=true,out=new Float32Array(P),job=0;
-const O2=D*H+H,O3=O2+H*H+H,K=O3+H+1,g=new Float32Array(K),a=new Float32Array(H),b=new Float32Array(H),db=new Float32Array(H);
-const rnd=()=>Math.sqrt(-2*Math.log(1-Math.random()))*Math.cos(6.2832*Math.random());
-$('letters').innerHTML=G.map(l=>`<button data-l="${l==='&'?'&amp;':l}">${l==='&'?'&amp;':l}</button>`).join('');
-function target(){
-  const S=N*4,c=document.createElement('canvas');c.width=c.height=S;const q=c.getContext('2d',{willReadFrequently:true});
-  let f=100;const font=()=>q.font=`700 ${f}px "Familjen Grotesk","Gulzar",serif`;font();
-  let m=q.measureText(glyph),w=m.actualBoundingBoxLeft+m.actualBoundingBoxRight,h=m.actualBoundingBoxAscent+m.actualBoundingBoxDescent;
-  f*=S*.88/Math.max(w,h,1);font();m=q.measureText(glyph);
-  q.fillText(glyph,S/2+(m.actualBoundingBoxLeft-m.actualBoundingBoxRight)/2,S/2+(m.actualBoundingBoxAscent-m.actualBoundingBoxDescent)/2);
-  const d=q.getImageData(0,0,S,S).data;T=new Float32Array(P);
-  for(let y=0;y<S;y++)for(let x=0;x<S;x++)T[(y>>2)*N+(x>>2)]+=d[(y*S+x)*4+3]/255/16;
-}
-function init(){
-  X=new Float32Array(P*D);W=new Float32Array(K);M=new Float32Array(K);V=new Float32Array(K);step=0;
-  for(let f=0;f<F;f++){const u=rnd()*15,v=rnd()*15;for(let i=0;i<P;i++){const z=u*(i%N)/N+v*((i/N)|0)/N;X[i*D+f*2]=Math.sin(z);X[i*D+f*2+1]=Math.cos(z)}}
-  for(let i=0;i<D*H;i++)W[i]=rnd()/Math.sqrt(D);for(let i=0;i<H*H;i++)W[O2+i]=rnd()/Math.sqrt(H);for(let i=0;i<H;i++)W[O3+i]=rnd()/Math.sqrt(H);
-}
-function fwd(i){
-  const o=i*D;
-  for(let j=0;j<H;j++){let s=W[D*H+j];for(let k=0;k<D;k++)s+=W[j*D+k]*X[o+k];a[j]=Math.tanh(s)}
-  let z=W[O3+H];
-  for(let j=0;j<H;j++){let s=W[O2+H*H+j];for(let k=0;k<H;k++)s+=W[O2+j*H+k]*a[k];b[j]=Math.tanh(s);z+=W[O3+j]*b[j]}
-  return 1/(1+Math.exp(-z));
-}
-function train(){
-  const B=192;g.fill(0);
-  for(let n=0;n<B;n++){
-    const i=Math.random()*P|0,e=(fwd(i)-T[i])/B,o=i*D;g[O3+H]+=e;
-    for(let j=0;j<H;j++){g[O3+j]+=e*b[j];const d=db[j]=e*W[O3+j]*(1-b[j]*b[j]);g[O2+H*H+j]+=d;for(let k=0;k<H;k++)g[O2+j*H+k]+=d*a[k]}
-    for(let k=0;k<H;k++){let s=0;for(let j=0;j<H;j++)s+=db[j]*W[O2+j*H+k];s*=1-a[k]*a[k];g[D*H+k]+=s;for(let q=0;q<D;q++)g[k*D+q]+=s*X[o+q]}
-  }
-  step++;const r=.006*(1-.8*step/MAX),c1=1-Math.pow(.9,step),c2=1-Math.pow(.999,step);
-  for(let i=0;i<K;i++){M[i]=.9*M[i]+.1*g[i];V[i]=.999*V[i]+.001*g[i]*g[i];W[i]-=r*M[i]/c1/(Math.sqrt(V[i]/c2)+1e-8)}
-}
-function draw(){
-  const s=cv.width/N;cx.clearRect(0,0,cv.width,cv.height);cx.fillStyle=getComputedStyle(cv).color;
-  let ok=0;cx.beginPath();
-  for(let i=0;i<P;i++){const v=out[i]=fwd(i);ok+=(v>.5)===(T[i]>.5);if(v>.03){const x=(i%N+.5)*s,y=((i/N|0)+.5)*s,r=s*.68*Math.sqrt(v);cx.moveTo(x+r,y);cx.arc(x,y,r,0,7)}}
-  cx.fill();$('stat').textContent=`${step.toLocaleString('en')} of ${MAX.toLocaleString('en')} training steps, ${Math.floor(ok/P*100)}% of dots right`;
-}
-function loop(id){
-  if(id!==job)return;
-  if(on&&seen&&step<MAX){const t=performance.now();do train();while(step<MAX&&performance.now()-t<9&&step%6);if(!still||step>=MAX)draw()}
-  if(step>=MAX){$('play').disabled=true;$('play').textContent='Finished';return}
-  requestAnimationFrame(()=>loop(id));
-}
-function start(){
-  document.querySelectorAll('#letters button').forEach(e=>e.setAttribute('aria-pressed',e.dataset.l===glyph));
-  on=true;$('play').disabled=false;$('play').textContent='Pause';init();target();draw();const id=++job;requestAnimationFrame(()=>loop(id));
-}
-$('letters').onclick=e=>{const l=e.target.dataset.l;if(l){glyph=l;$('own').value='';start()}};
-$('own').oninput=e=>{const v=e.target.value.trim();if(v){glyph=v;start()}};
-$('again').onclick=start;$('play').onclick=()=>{on=!on;$('play').textContent=on?'Pause':'Continue'};
-const ro=new ResizeObserver(()=>{const w=Math.round(cv.clientWidth*Math.min(devicePixelRatio||1,2));if(w&&w!==cv.width){cv.width=cv.height=w;if(T)draw()}});ro.observe(cv);
-const io=new IntersectionObserver(e=>seen=e[0].isIntersecting);io.observe(cv);
-const mo=new MutationObserver(()=>T&&draw());mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
-matchMedia('(prefers-color-scheme:dark)').addEventListener('change',()=>T&&draw());
-const Q=[['length','Length','لمبائی',34,48,40],['chest','Chest','چھاتی',32,52,42],['shoulder','Shoulder','کندھا',14,22,18],['sleeve','Sleeve','بازو',18,28,24],['collar','Collar','کالر',13,20,16]];
-let z=Q.map(q=>q[5]),cm=false,act=0;
-$('sizes').innerHTML=Q.map((q,i)=>`<label for="s-${q[0]}"><span>${q[1]}</span><output id="o-${q[0]}"></output><span lang="ur" dir="rtl">${q[2]}</span><input type="range" id="s-${q[0]}" data-i="${i}" min="${q[3]}" max="${q[4]}" step="0.5"></label>`).join('');
-function sew(){
-  const u=v=>cm?`${(v*2.54).toFixed(1)} cm`:`${v} in`,[L,C,S,A,K]=z,s=7,x=200,y=42,h=y+L*s,sh=S*s/2,c=C*s/4,n=K*s/6.28,ax=y+66,hem=c+16,ex=sh+A*s*.44,ey=y+14+A*s*.9;
-  Q.forEach((q,i)=>{$('s-'+q[0]).value=z[i];$('s-'+q[0]).setAttribute('aria-valuetext',u(z[i]));$('o-'+q[0]).textContent=u(z[i])});
-  $('inch').setAttribute('aria-pressed',!cm);$('cm').setAttribute('aria-pressed',cm);
-  const body=`M${x-n} ${y}L${x-sh} ${y+14}Q${x-sh+8} ${y+44} ${x-c} ${ax}L${x-hem} ${h}H${x+hem}L${x+c} ${ax}Q${x+sh-8} ${y+44} ${x+sh} ${y+14}L${x+n} ${y}Z`;
-  const arm=d=>`M${x+d*sh} ${y+14}L${x+d*ex} ${ey}L${x+d*(ex-32)} ${ey+13}L${x+d*c} ${ax}L${x+d*(Math.min(c,sh)-24)} ${y+44}Z`;
-  const M=[[x+hem+12,y,x+hem+12,h],[x-c,ax+6,x+c,ax+6],[x-sh,y-10,x+sh,y-10],[x+sh+9,y+10,x+ex+9,ey-4],[x-n,y-4,x+n,y-4]][act];
-  const tx=act==0?M[0]-8:act==3?384:x,ty=act==0?h-14:act==3?y+22:act==1?y+138:y-18;
-  $('kameez').innerHTML=`<g transform="translate(9 9)" fill="#c93a20"><path d="${body}${arm(1)}${arm(-1)}"/></g><path fill="#dfe5f0" d="${arm(1)}${arm(-1)}"/><path fill="#fff" d="${body}"/><path fill="none" stroke="#10131c" stroke-width="2" stroke-dasharray="5 4" d="M${x-hem+3} ${h-9}H${x+hem-3}M${x-8} ${y+4}V${y+112}H${x+8}V${y+4}"/><path fill="#cfd8ea" d="M${x-n} ${y}Q${x} ${y+20} ${x+n} ${y}L${x+n-3} ${y-8}H${x-n+3}Z"/>${[30,58,86].map(b=>`<circle cx="${x}" cy="${y+b}" r="3" fill="#1b57dc"/>`).join('')}<path stroke="#1b57dc" stroke-width="5" stroke-linecap="round" d="M${M[0]} ${M[1]}L${M[2]} ${M[3]}"/><text x="${tx}" y="${ty}" text-anchor="${act==0||act==3?'end':'middle'}" font-family="Familjen Grotesk,sans-serif" font-weight="700" font-size="17" fill="#10131c">${act==0?'':u(z[act])}</text>`;
-}
-$('sizes').oninput=e=>{act=+e.target.dataset.i;z[act]=+e.target.value;sew()};
-$('sizes').addEventListener('focusin',e=>{if(e.target.dataset.i){act=+e.target.dataset.i;sew()}});
-$('inch').onclick=()=>{cm=false;sew()};$('cm').onclick=()=>{cm=true;sew()};$('reset').onclick=()=>{z=Q.map(q=>q[5]);act=1;sew()};act=1;sew();
-const T3=[['Applicants are required to furnish attested copies of all academic transcripts prior to the stipulated deadline.','Send certified copies of your marks sheets before the last date.','آخری تاریخ سے پہلے اپنی مارک شیٹس کی تصدیق شدہ نقول جمع کروائیں۔'],['Submissions deemed incomplete will be returned without evaluation.','If something is missing, your form will be sent back and nobody will review it.','اگر کوئی چیز کم ہوئی تو فارم جانچے بغیر واپس کر دیا جائے گا۔'],['Fees remitted in respect of the application are non-refundable under all circumstances.','You cannot get the application fee back for any reason.','درخواست کی فیس کسی بھی صورت میں واپس نہیں ہوگی۔']];
-let R={v:0,i:0,f:true,s:24};
-function read(){
-  $('page').className=R.f?'f':'';$('page').style.fontSize=R.s+'px';$('size').value=R.s;
-  $('page').innerHTML=T3.map((s,i)=>`<p data-i="${i}" class="${i===R.i?'on':''}" ${R.v===2?'lang="ur" dir="rtl"':''}>${s[R.v]}</p>`).join('');
-  document.querySelectorAll('#ver button').forEach(e=>e.setAttribute('aria-pressed',+e.dataset.v===R.v));
-  $('focus').setAttribute('aria-pressed',R.f);$('prev').disabled=!R.i;$('next').disabled=R.i===T3.length-1;
-}
-$('ver').onclick=e=>{const b=e.target.closest('button');if(b){R.v=+b.dataset.v;read()}};
-$('page').onclick=e=>{if(e.target.dataset.i){R.i=+e.target.dataset.i;read()}};
-$('prev').onclick=()=>{R.i--;read()};$('next').onclick=()=>{R.i++;read()};$('focus').onclick=()=>{R.f=!R.f;read()};$('size').oninput=e=>{R.s=+e.target.value;read()};
-const U=[['ahead','People ahead of you',0,40,12],['desks','Counters open',1,5,2],['mins','Average minutes per person',1,10,4]];let w=U.map(u=>u[4]);
-$('qs').innerHTML=U.map((u,i)=>`<label for="q-${u[0]}">${u[1]}<output id="v-${u[0]}"></output><input type="range" id="q-${u[0]}" data-i="${i}" min="${u[2]}" max="${u[3]}"></label>`).join('');
-function queue(){
-  const [n,c,m]=w,e=[];U.forEach((u,i)=>{$('q-'+u[0]).value=w[i];$('v-'+u[0]).textContent=w[i]});
-  // Everyone at a counter counts as ahead; a gamma(2) service time averages m minutes.
-  const time=()=>-m/2*Math.log((1-Math.random())*(1-Math.random()));
-  for(let k=0;k<2000;k++){const d=Array.from({length:c},()=>0);for(let j=0;j<n;j++)d[d.indexOf(Math.min(...d))]+=time();e.push(Math.min(...d))}
-  e.sort((a,b)=>a-b);const at=q=>Math.round(e[Math.floor(q*1999)]);
-  $('wait').textContent=`${at(.5)} min`;$('range').textContent=n<c?'A counter is free, so you can go straight up.':`Most likely between ${at(.1)} and ${at(.9)} minutes, in 8 of 10 simulated queues.`;
-  $('line').innerHTML=Array.from({length:n+1},(_,i)=>{const x=24+i%11*43,y=26+(i/11|0)*62,f=i===n?'#ff5a3c':i<c?'#fff':'#a9c4ff';return `<circle cx="${x}" cy="${y-8}" r="9" fill="${f}"/><path fill="${f}" d="M${x-14} ${y+26}V${y+17}a14 14 0 0 1 28 0V${y+26}Z"/>`}).join('');
-}
-$('qs').oninput=e=>{w[+e.target.dataset.i]=+e.target.value;queue()};read();queue();
-const hot=window.claude?.hot;hot?.snapshot(()=>({glyph,own:$('own').value,z,cm,R,w,x:window.workState?.()}));
-const boot=d=>{window.workBoot?.(d?.x);if(d?.R){R=d.R;read()}if(d?.w?.length===3){w=d.w;queue()}if(d?.z?.length===5){z=d.z;cm=!!d.cm;sew()}if(d?.glyph){glyph=d.glyph;$('own').value=d.own||''}
-  Promise.race([Promise.all([document.fonts.load('700 40px "Familjen Grotesk"','gR&'),document.fonts.load('40px Gulzar','عک')]),new Promise(r=>setTimeout(r,2500))]).catch(()=>{}).then(start)};
-hot?.ready?hot.ready(boot):boot({});
-}</script></body></html>
+<script type="module" src="site.js"></script>
+</body>
+</html>
